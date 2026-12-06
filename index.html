@@ -8,10 +8,7 @@
     <meta name="author" content="Arslan Artykov">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/icon.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500&family=Lora:ital,wght@0,400;0,600;1,400&family=Roboto:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=6">
 
   </head>
 
@@ -19,7 +16,7 @@
     <table class="page"><tbody>
       <tr>
         <td>
-          <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <table class="intro" style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:16px 2.5% 16px 16px;width:63%;vertical-align:middle">
                 <p class="name">
@@ -53,6 +50,51 @@
             </tr>
           </tbody></table>
           <table class="papers"><tbody>
+            <tr class="paper-row">
+              <td style="padding:16px;width:20%;vertical-align:middle">
+                <div class="thumb">
+                  <div class="venue-badge venue-3dv">3DV</div>
+                  <div class="one" style="aspect-ratio: 2684 / 770">
+                    <video
+                        id="sim2art_video"
+                        muted
+                        loop
+                        playsinline
+                        poster="images/first_frame.png">
+                      <source src="images/box.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                </div>
+                <script type="text/javascript">
+                  const sim2artVideo = document.getElementById('sim2art_video');
+                  sim2artVideo.addEventListener('mouseenter', () => {
+                    sim2artVideo.play();
+                  });
+                  sim2artVideo.addEventListener('mouseleave', () => {
+                    sim2artVideo.pause();
+                    sim2artVideo.currentTime = 0;
+                  });
+                </script>
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle">
+                <a href="">
+                  <span class="papertitle">MOSAIC: A Data-Driven Method for Modeling Articulated Objects from a Single Casual Video</span>
+                </a>
+                <br>
+                <strong>Arslan Artykov</strong>,
+                <a href=" ">Tom Ravaud</a>,
+                <a href="https://csautier.github.io/">Corentin Sautier</a>,
+                <a href="https://vincentlepetit.github.io/">Vincent Lepetit</a>
+                <br>
+                <em>3DV, 2027</em>
+                <br>
+                arXiv (coming soon)
+                <p></p>
+                <p>
+                  Trained entirely on synthetic data, our method achieves strong generalization to real-world articulated objects. It works directly on casually captured videos, enabling practical, scalable, and real-time articulated object understanding in dynamic environments.
+                </p>
+              </td>
+            </tr>
             <tr class="paper-row">
               <td style="padding:16px;width:20%;vertical-align:middle">
                 <div class="thumb">
@@ -97,53 +139,6 @@
                 <p></p>
                 <p>
                   We propose a category-agnostic optimization framework that treats articulated object understanding as a primitive-fitting problem. Geometric primitives serve as a proxy representation that avoids the pitfalls of unstable point tracks; a novel mechanism organizes them into coherent parts constrained by revolute and prismatic joints.
-                </p>
-              </td>
-            </tr>
-            <tr class="paper-row">
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="thumb">
-                  <div class="venue-badge venue-3dv">3DV</div>
-                  <div class="one" style="aspect-ratio: 2684 / 770">
-                    <video
-                        id="sim2art_video"
-                        muted
-                        loop
-                        playsinline
-                        poster="images/first_frame.png">
-                      <source src="images/box.mp4" type="video/mp4">
-                    </video>
-                  </div>
-                </div>
-                <script type="text/javascript">
-                  const sim2artVideo = document.getElementById('sim2art_video');
-                  sim2artVideo.addEventListener('mouseenter', () => {
-                    sim2artVideo.play();
-                  });
-                  sim2artVideo.addEventListener('mouseleave', () => {
-                    sim2artVideo.pause();
-                    sim2artVideo.currentTime = 0;
-                  });
-                </script>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="">
-                  <span class="papertitle">MOSAIC: A Data-Driven Method for Modeling Articulated Objects from a Single Casual Video</span>
-                </a>
-                <br>
-                <strong>Arslan Artykov</strong>,
-                <a href=" ">Tom Ravaud</a>,
-                <a href="https://csautier.github.io/">Corentin Sautier</a>,
-                <a href="https://vincentlepetit.github.io/">Vincent Lepetit</a>
-                <br>
-                <em>3DV, 2027</em>
-                <br>
-                <a href="">project page</a>
-                /
-                <a href="">arXiv</a>
-                <p></p>
-                <p>
-                  Trained entirely on synthetic data, our method achieves strong generalization to real-world articulated objects. It works directly on casually captured videos, enabling practical, scalable, and real-time articulated object understanding in dynamic environments.
                 </p>
               </td>
             </tr>
